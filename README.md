@@ -8,5 +8,5 @@ The [Code directory](Code/) contains TUT, six baseline adapters, and the long-ho
 
 ## Contact
 
-If you have any questions, please contact [im@xhy.im](mailto:im@xhy.im) first — we are happy to help!
+If you have any questions, please contact [im@xhy.im](mailto:im@xhy.im).
 
